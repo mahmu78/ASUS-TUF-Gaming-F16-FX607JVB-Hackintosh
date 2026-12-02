@@ -44,7 +44,7 @@ No Apple software is distributed in this repository, only the EFI folder.
 
 ## What works
 
-- **dGPU:** RTX 3050 with Metal 3 hardware acceleration via NullMoth in Ultimate (dGPU only) mode [state whether it also works in Standard mode].
+- **dGPU:** RTX 3050 with Metal 3 hardware acceleration via NullMoth in Ultimate (dGPU only) mode [dGPU works seconds graphics in standart mode].
 - **iGPU:** Intel Graphics (8086:A7AB) with 1536 MB and Metal 2 through WhateverXe 0.8.5 + WhateverXe Graphics 0.4.5. In Standard (hybrid) mode it is the main accelerator and drives the built-in display.
 - **Built-in display:** full resolution and refresh rate through dGPU routing in Ultimate mode; in Standard mode the display is driven by the iGPU.
 - **Audio:** built-in speakers and 3.5mm headphone jack (AppleALC).
