@@ -26,7 +26,7 @@ No Apple software is distributed in this repository, only the EFI folder.
 | WhateverXe / WhateverXe Graphics | 0.8.7 / 0.4.6 (iGPU working, see below) |
 | AsusBridge | 3.0 |
 | RTL8111 (Ethernet) | 2.4.2, see "Ethernet" |
-| AirPort_RTW89 (Wi-Fi) | TODO: installed version |
+| AirPort_RTW89 (Wi-Fi) |0.7.1 |
 | BIOS | FX607VJB.338 |
 
 ## System specifications
