@@ -118,7 +118,7 @@ Screenshots (About This Mac, CPU and GPU comparisons) are in the `screenshots/` 
 - **NVIDIA HDMI / DisplayPort audio:** audio over external displays through the dGPU does not work.
 - **Heavy Java mods (for example Minecraft MTR, Create):** occasional stutter, likely from P-core / E-core scheduling.
 - **Browsers:** the camera works in Safari. Chromium-based browsers apply stricter sandbox / TCC limits. Intermittent rendering glitches and video stutters occur on VP9 and AV1 streams due to hardware video decode / Metal synchronization behavior. Forcing H.264 playback (e.g., via `h264ify` / `enhanced-h264ify`) resolves the stutter and ensures smooth playback.
-- **UI artifacts:** About This Mac or System Settings may occasionally render blank or show dark text on light backgrounds. TODO: re-test now that the iGPU works and update or remove this line.
+- **UI artifacts:** About This Mac or System Settings may occasionally render blank or show dark text on light backgrounds. 
 - **Battery charge limit in dual boot:** the 80% limit is handled by the ASUS embedded controller, so switching between Windows and macOS can occasionally reset it.
 
 ## Using AsusBridge
