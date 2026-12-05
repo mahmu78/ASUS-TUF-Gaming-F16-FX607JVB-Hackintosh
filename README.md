@@ -48,7 +48,7 @@ No Apple software is distributed in this repository, only the EFI folder.
 - **iGPU:** Intel Graphics (8086:A7AB) with 1536 MB and Metal 2 through WhateverXe 0.8.7 + WhateverXe Graphics 0.4.6. In Standard (hybrid) mode it is the main accelerator and drives the built-in display.
 - **Built-in display:** full resolution and refresh rate through dGPU routing in Ultimate mode; in Standard mode the display is driven by the iGPU.
 - **Audio:** built-in speakers and 3.5mm headphone jack (AppleALC).
-- **Wi-Fi and Bluetooth:** RTL8852BE Wi-Fi works on home networks (WPA2/WPA3) and on enterprise networks (tested on a university network and a dormitory network) with AirPort_RTW89. Bluetooth works, but connecting a Bluetooth headset can be unstable (see Known limitations).
+- **Wi-Fi and Bluetooth:** RTL8852BE Wi-Fi works on home networks (WPA2/WPA3) and on enterprise networks with AirPort_RTW89. Bluetooth works, but connecting a Bluetooth headset can be unstable (see Known limitations).
 - **Ethernet:** works with the kext version listed above (see "Ethernet").
 - **Power and thermals:** CPU power management, battery readout, fan telemetry and an 80% charge limit through AsusBridge.
 - **Input:** keyboard (including backlight and Fn hotkeys) and touchpad with multi-touch gestures.
