@@ -94,7 +94,7 @@ The latest `RealtekRTL8111.kext` release I downloaded (version 3.0) did not work
 
 The Windows and NVIDIA (NullMoth) rows were run on AC power with Armoury Crate set to Ultimate (dGPU) mode. The Intel iGPU row was run in Standard mode.
 
-| Test | Windows 11 | macOS Sequoia 15.8.3 (NullMoth) | macOS vs Windows |
+| Test | Windows 11 | macOS Sequoia 15.8.3  | macOS vs Windows |
 |---|---|---|---|
 | CPU, single-core | 1,854 | 971 | 52% |
 | CPU, multi-core | 8,154 | 5,643 | 69% |
